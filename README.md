@@ -97,6 +97,7 @@ The following open-source frameworks, reverse-engineered bridges, telecom daemon
 | **[drbh/power-message](https://github.com/drbh/power-message)** | [![Stars](https://img.shields.io/github/stars/drbh/power-message?style=social&color=white)](https://github.com/drbh/power-message/stargazers) | Go | Minimalist local REST API for sending iMessages and querying contacts on macOS via native command hooks. |
 | **[jonmmease/jons-mcp-imessage](https://github.com/jonmmease/jons-mcp-imessage)** | [![Stars](https://img.shields.io/github/stars/jonmmease/jons-mcp-imessage?style=social&color=white)](https://github.com/jonmmease/jons-mcp-imessage/stargazers) | Python | Model Context Protocol (MCP) server enabling LLMs (Claude Code, Cursor) to search conversation history and dispatch iMessages. |
 | **[tchbw/mcp-imessage](https://github.com/tchbw/mcp-imessage)** | [![Stars](https://img.shields.io/github/stars/tchbw/mcp-imessage?style=social&color=white)](https://github.com/tchbw/mcp-imessage/stargazers) | TypeScript | Fast MCP server allowing AI assistants to read and send native Apple iMessages using local AppleScript execution. |
+| **[Mail-0/imessage-mcp-server](https://github.com/Mail-0/imessage-mcp-server)** | [![Stars](https://img.shields.io/github/stars/Mail-0/imessage-mcp-server?style=social&color=white)](https://github.com/Mail-0/imessage-mcp-server/stargazers) | TypeScript / Node.js | Local MCP server for sending iMessage texts and reading replies through the Keiki iMessage API. |
 
 ---
 
